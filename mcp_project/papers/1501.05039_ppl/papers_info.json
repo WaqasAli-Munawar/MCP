@@ -1,0 +1,70 @@
+{
+  "1501.05039v1": {
+    "title": "Defining Data Science",
+    "authors": [
+      "Yangyong Zhu",
+      "Yun Xiong"
+    ],
+    "summary": "Data science is gaining more and more and widespread attention, but no\nconsensus viewpoint on what data science is has emerged. As a new science, its\nobjects of study and scientific issues should not be covered by established\nsciences. Data in cyberspace have formed what we call datanature. In the\npresent paper, data science is defined as the science of exploring datanature.",
+    "pdf_url": "http://arxiv.org/pdf/1501.05039v1",
+    "published": "2015-01-21"
+  },
+  "2112.00364v3": {
+    "title": "Compiling Universal Probabilistic Programming Languages with Efficient Parallel Sequential Monte Carlo Inference",
+    "authors": [
+      "Daniel Lund\u00e9n",
+      "Joey \u00d6hman",
+      "Jan Kudlicka",
+      "Viktor Senderov",
+      "Fredrik Ronquist",
+      "David Broman"
+    ],
+    "summary": "Probabilistic programming languages (PPLs) allow users to encode arbitrary\ninference problems, and PPL implementations provide general-purpose automatic\ninference for these problems. However, constructing inference implementations\nthat are efficient enough is challenging for many real-world problems. Often,\nthis is due to PPLs not fully exploiting available parallelization and\noptimization opportunities. For example, handling probabilistic checkpoints in\nPPLs through continuation-passing style transformations or non-preemptive\nmultitasking -- as is done in many popular PPLs -- often disallows compilation\nto low-level languages required for high-performance platforms such as GPUs. To\nsolve the checkpoint problem, we introduce the concept of PPL control-flow\ngraphs (PCFGs) -- a simple and efficient approach to checkpoints in low-level\nlanguages. We use this approach to implement RootPPL: a low-level PPL built on\nCUDA and C++ with OpenMP, providing highly efficient and massively parallel SMC\ninference. We also introduce a general method of compiling universal high-level\nPPLs to PCFGs and illustrate its application when compiling Miking CorePPL -- a\nhigh-level universal PPL -- to RootPPL. The approach is the first to compile a\nuniversal PPL to GPUs with SMC inference. We evaluate RootPPL and the CorePPL\ncompiler through a set of real-world experiments in the domains of\nphylogenetics and epidemiology, demonstrating up to 6x speedups over\nstate-of-the-art PPLs implementing SMC inference.",
+    "pdf_url": "http://arxiv.org/pdf/2112.00364v3",
+    "published": "2021-12-01"
+  },
+  "cond-mat/0309597v4": {
+    "title": "A Universal Intrinsic Scale of Hole Concentration for High-Tc Cuprates",
+    "authors": [
+      "T. Honma",
+      "P. H. Hor",
+      "H. H. Hsieh",
+      "M. Tanimoto"
+    ],
+    "summary": "We have measured thermoelectric power (TEP) as a function of hole\nconcentration per CuO2 layer, Ppl, in Y1-xCaxBa2Cu3O6 (Ppl = x/2) with no\noxygen in the Cu-O chain layer. The room-temperature TEP as a function of Ppl,\nS290(Ppl), of Y1-xCaxBa2Cu3O6 behaves identically to that of La2-zSrzCuO4 (Ppl\n= z). We argue that S290(Ppl) represents a measure of the intrinsic equilibrium\nelectronic states of doped holes and, therefore, can be used as a common scale\nfor the carrier concentrations of layered cuprates. We shows that the Ppl\ndetermined by this new universal scale is consistent with both hole\nconcentration microscopically determined by NQR and the hole concentration\nmacroscopically determined by the Cu valency. We find two characteristic\nscaling temperatures, TS* and TS2*, in the TEP vs. temperature curves that\nchange systematically with doping. Based on the universal scale, we uncover a\nuniversal phase diagram in which almost all the experimentally determined\npseudogap temperatures as a function of Ppl fall on two common curves; upper\npseudogap temperature defined by the TS* versus Ppl curve and lower pseudogap\ntemperature defined by the TS2* versus Ppl curve. We find that while pseudogaps\nare intrinsic properties of doped holes of a single CuO2 layer for all high-Tc\ncuprates, Tc depends on the number of layers, therefore the inter-layer\ncoupling, in each individual system.",
+    "pdf_url": "http://arxiv.org/pdf/cond-mat/0309597v4",
+    "published": "2003-09-25"
+  },
+  "2010.08886v1": {
+    "title": "PPL Bench: Evaluation Framework For Probabilistic Programming Languages",
+    "authors": [
+      "Sourabh Kulkarni",
+      "Kinjal Divesh Shah",
+      "Nimar Arora",
+      "Xiaoyan Wang",
+      "Yucen Lily Li",
+      "Nazanin Khosravani Tehrani",
+      "Michael Tingley",
+      "David Noursi",
+      "Narjes Torabi",
+      "Sepehr Akhavan Masouleh",
+      "Eric Lippert",
+      "Erik Meijer"
+    ],
+    "summary": "We introduce PPL Bench, a new benchmark for evaluating Probabilistic\nProgramming Languages (PPLs) on a variety of statistical models. The benchmark\nincludes data generation and evaluation code for a number of models as well as\nimplementations in some common PPLs. All of the benchmark code and PPL\nimplementations are available on Github. We welcome contributions of new models\nand PPLs and as well as improvements in existing PPL implementations. The\npurpose of the benchmark is two-fold. First, we want researchers as well as\nconference reviewers to be able to evaluate improvements in PPLs in a\nstandardized setting. Second, we want end users to be able to pick the PPL that\nis most suited for their modeling application. In particular, we are interested\nin evaluating the accuracy and speed of convergence of the inferred posterior.\nEach PPL only needs to provide posterior samples given a model and observation\ndata. The framework automatically computes and plots growth in predictive\nlog-likelihood on held out data in addition to reporting other common metrics\nsuch as effective sample size and $\\hat{r}$.",
+    "pdf_url": "http://arxiv.org/pdf/2010.08886v1",
+    "published": "2020-10-17"
+  },
+  "2210.05892v2": {
+    "title": "Perplexity from PLM Is Unreliable for Evaluating Text Quality",
+    "authors": [
+      "Yequan Wang",
+      "Jiawen Deng",
+      "Aixin Sun",
+      "Xuying Meng"
+    ],
+    "summary": "Recently, amounts of works utilize perplexity~(PPL) to evaluate the quality\nof the generated text. They suppose that if the value of PPL is smaller, the\nquality(i.e. fluency) of the text to be evaluated is better. However, we find\nthat the PPL referee is unqualified and it cannot evaluate the generated text\nfairly for the following reasons: (i) The PPL of short text is larger than long\ntext, which goes against common sense, (ii) The repeated text span could damage\nthe performance of PPL, and (iii) The punctuation marks could affect the\nperformance of PPL heavily. Experiments show that the PPL is unreliable for\nevaluating the quality of given text. Last, we discuss the key problems with\nevaluating text quality using language models.",
+    "pdf_url": "http://arxiv.org/pdf/2210.05892v2",
+    "published": "2022-10-12"
+  }
+}

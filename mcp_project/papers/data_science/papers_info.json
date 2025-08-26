@@ -1,0 +1,21 @@
+{
+  "2403.00776v1": {
+    "title": "A framework for understanding data science",
+    "authors": [
+      "Michael L Brodie"
+    ],
+    "summary": "The objective of this research is to provide a framework with which the data\nscience community can understand, define, and develop data science as a field\nof inquiry. The framework is based on the classical reference framework\n(axiology, ontology, epistemology, methodology) used for 200 years to define\nknowledge discovery paradigms and disciplines in the humanities, sciences,\nalgorithms, and now data science. I augmented it for automated problem-solving\nwith (methods, technology, community). The resulting data science reference\nframework is used to define the data science knowledge discovery paradigm in\nterms of the philosophy of data science addressed in previous papers and the\ndata science problem-solving paradigm, i.e., the data science method, and the\ndata science problem-solving workflow, both addressed in this paper. The\nframework is a much called for unifying framework for data science as it\ncontains the components required to define data science. For insights to better\nunderstand data science, this paper uses the framework to define the emerging,\noften enigmatic, data science problem-solving paradigm and workflow, and to\ncompare them with their well-understood scientific counterparts, scientific\nproblem-solving paradigm and workflow.",
+    "pdf_url": "http://arxiv.org/pdf/2403.00776v1",
+    "published": "2024-02-14"
+  },
+  "1501.05039v1": {
+    "title": "Defining Data Science",
+    "authors": [
+      "Yangyong Zhu",
+      "Yun Xiong"
+    ],
+    "summary": "Data science is gaining more and more and widespread attention, but no\nconsensus viewpoint on what data science is has emerged. As a new science, its\nobjects of study and scientific issues should not be covered by established\nsciences. Data in cyberspace have formed what we call datanature. In the\npresent paper, data science is defined as the science of exploring datanature.",
+    "pdf_url": "http://arxiv.org/pdf/1501.05039v1",
+    "published": "2015-01-21"
+  }
+}

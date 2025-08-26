@@ -1,0 +1,12 @@
+Summary of Papers on Deep Learning:
+
+1. Paper Title: Opening the black box of deep learning
+   Authors: Dian Lei, Xiaoxiao Chen, Jianfei Zhao
+   Published Date: 2018-05-22
+   Summary: The paper explores the internal mechanism of deep learning from a physical system perspective, using physics principles to answer theoretical puzzles in deep learning. It presents calculation methods and theoretical direction for the future development of deep learning. [PDF](http://arxiv.org/pdf/1805.08355v1)
+
+2. Paper Title: Concept-Oriented Deep Learning
+   Author: Daniel T Chang
+   Published Date: 2018-06-05
+   Summary: This paper introduces concept-oriented deep learning (CODL) which extends machine learning with concept representations for interpretability, transferability, and requiring less labeled data. It discusses concept graphs, representations, exemplars, and learning systems. [PDF](http://arxiv.org/pdf/1806.01756v1)
+
